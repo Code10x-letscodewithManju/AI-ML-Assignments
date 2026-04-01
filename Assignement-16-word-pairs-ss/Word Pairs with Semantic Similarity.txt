@@ -1,0 +1,21 @@
+Assignment — Semantic Meaning
+
+Word Pairs with Semantic Similarity
+
+Car – Automobile
+Both words mean the same type of vehicle. They are synonyms and used interchangeably.
+Happy – Joyful
+Both words express a positive emotion and similar feeling of happiness.
+Big – Large
+Both describe size and are used to represent something of greater scale.
+Teacher – Instructor
+Both refer to a person who teaches or guides students.
+Fast – Quick
+Both words describe speed and are used in similar contexts
+
+
+Explanation:
+
+Semantic similarity means how close the meanings of two words are. Words that 
+have similar meanings or are used in similar contexts are considered semantically similar. 
+This concept is important in NLP for understanding language and improving models.

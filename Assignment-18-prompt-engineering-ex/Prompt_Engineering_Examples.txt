@@ -1,0 +1,29 @@
+Assignment — Prompt Engineer
+
+1. Resume Prompt
+
+Weak Prompt:
+“Make a resume”
+
+Strong Prompt:
+“Create a professional resume for a Computer Science student skilled in Python, Machine Learning, and NLP. Include sections for education, projects, skills, and achievements. Keep it concise and ATS-friendly.”
+
+2. Business Idea Prompt
+
+Weak Prompt:
+“Give a business idea”
+
+Strong Prompt:
+“Suggest a unique AI-based startup idea for the Indian market that solves a real-world problem. Include target users, problem statement, solution, and revenue model.”
+
+3. Study Plan Prompt
+
+Weak Prompt:
+“Make a study plan”
+
+Strong Prompt:
+“Create a 4-week study plan for learning Machine Learning from basics to intermediate level. Include daily topics, practice tasks, and revision days.”
+
+4. Comparison Explanation
+Weak prompts are vague and unclear, so they give general or less useful answers.
+Strong prompts are specific, structured, and include clear instructions, which results in better and more accurate outputs.

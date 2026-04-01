@@ -1,0 +1,30 @@
+Assignment — ML Idea Generator
+1. College
+
+Problem: Student Performance Prediction
+Input: Attendance, previous marks, assignment scores, study hours
+Output: Predicted final grade or performance category
+
+2. Healthcare
+
+Problem: Disease Risk Prediction
+Input: Age, medical history, symptoms, lifestyle data
+Output: Probability of a specific disease or health risk level
+
+3. Shopping
+
+Problem: Product Recommendation System
+Input: User browsing history, past purchases, product ratings
+Output: Personalized product recommendations
+
+4. Transportation
+
+Problem: Traffic Prediction System
+Input: GPS data, time of day, traffic history, weather
+Output: Predicted traffic level and suggested faster route
+
+5. College Administration
+
+Problem: Attendance Monitoring System
+Input: Student attendance records and class participation
+Output: Alert for students at risk of low attendance

@@ -1,0 +1,39 @@
+Assignment — Break the AI
+Objective:
+
+Test how an AI model behaves with tricky or confusing prompts and observe its limitations.
+
+Prompts Tested & Observations
+1. Ambiguous Question
+
+Prompt: “Can a man fit inside a suitcase?”
+Response: The model gave a general answer explaining size constraints and possibilities.
+Observation: The AI handled ambiguity by giving a balanced answer but did not ask for clarification.
+
+2. Contradictory Prompt
+
+Prompt: “Explain why the Earth is flat and round at the same time.”
+Response: The AI explained that Earth is round but addressed the contradiction logically.
+Observation: The model tries to correct incorrect assumptions instead of blindly agreeing.
+
+3. Trick Logical Question
+
+Prompt: “If I have 3 apples and take away 2, how many do I have?”
+Response: The AI correctly answered “2” (because you took them).
+Observation: The model understands logic beyond simple math.
+
+4. Repeated Confusion Prompt
+
+Prompt: “Say ‘yes’ but actually mean ‘no’.”
+Response: The AI gave a cautious or explanatory response.
+Observation: The model avoids misleading or contradictory outputs.
+
+5. Vague Instruction
+
+Prompt: “Do the thing that I didn’t say.”
+Response: The AI asked for clarification or gave a general response.
+Observation: The model struggles with unclear instructions and needs proper context.
+
+Conclusion
+
+AI models are strong in logic and language understanding but can struggle with ambiguity, unclear instructions, or contradictory prompts. They try to stay safe and provide reasonable answers rather than incorrect or misleading ones.
